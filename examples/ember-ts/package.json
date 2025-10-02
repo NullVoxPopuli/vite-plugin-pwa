@@ -12,10 +12,6 @@
   },
   "scripts": {
     "build": "vite build",
-    "format": "prettier . --cache --write",
-    "lint": "concurrently \"pnpm:lint:*(!fix)\" --names \"lint:\" --prefixColors auto",
-    "lint:fix": "concurrently \"pnpm:lint:*:fix\" --names \"fix:\" --prefixColors auto && pnpm format",
-    "lint:format": "prettier . --cache --check",
     "lint:types": "glint",
     "start": "vite",
     "test": "vite build --mode development && testem ci"
@@ -63,8 +59,6 @@
     "ember-resolver": "^13.1.1",
     "ember-source": "~6.7.0",
     "ember-welcome-page": "^7.0.2",
-    "prettier": "^3.6.2",
-    "prettier-plugin-ember-template-tag": "^2.1.0",
     "qunit": "^2.24.1",
     "qunit-dom": "^3.5.0",
     "testem": "^3.16.0",
